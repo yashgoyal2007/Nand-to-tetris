@@ -1,0 +1,1 @@
+Supporting HDL chips used by CPU/Memory. These include ALU, PC, registers and RAM hierarchy. Basic Project 1 combinational chips (Not, And, Or, Mux, DMux, 16-bit variants, multiway mux/demux) are expected to be available as standard built-ins in the Nand2Tetris Hardware Simulator or supplied from your completed Project 1 folder.

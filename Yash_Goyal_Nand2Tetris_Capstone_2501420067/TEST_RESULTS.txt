@@ -1,0 +1,25 @@
+NAND2TETRIS CAPSTONE — LOCAL CHECK RESULTS
+Student: Yash Goyal
+Roll No: 2501420067
+K: 67
+
+Part B assembler:
+- Add.asm assembled successfully (6 instructions).
+- Max.asm assembled successfully (18 instructions).
+- Rect.asm assembled successfully (23 instructions).
+- Pong.asm assembled successfully (44 instructions; compact Pong-style sample in source package).
+- Invalid instruction diagnostic test passed: reports original source line number (line 3).
+- K mod 3 = 1 feature is enabled; no symbols.txt export is produced.
+
+Part C:
+- Box.asm assembled successfully.
+- Box.hack contains 50 valid 16-bit binary instructions.
+- Static source checks confirm starting address 18528, four screen words per row and a 20-row loop.
+
+Part A:
+- Static HDL source checks passed for CPU jump encoding and PC state wiring.
+- These are static checks, not a claim that the official Hardware Simulator test suite was rerun.
+
+Evidence:
+- Screenshots are unchanged reference images from the supplied source project materials.
+- They are not new Yash-specific execution captures.

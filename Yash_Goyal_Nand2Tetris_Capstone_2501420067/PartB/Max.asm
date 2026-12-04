@@ -1,0 +1,21 @@
+// Computes max(R0, R1) and stores it in R2.
+@R0
+D=M
+@R1
+D=D-M
+@R0_IS_MAX
+D;JGT
+@R1
+D=M
+@R2
+M=D
+@END
+0;JMP
+(R0_IS_MAX)
+@R0
+D=M
+@R2
+M=D
+(END)
+@END
+0;JMP
